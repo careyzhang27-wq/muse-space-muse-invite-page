@@ -1,0 +1,15 @@
+{
+  "spec": "1",
+  "name": "Muse 邀请页",
+  "version": "1.0.0",
+  "category": "自媒体",
+  "tags": [
+    "邀请码",
+    "分享页",
+    "Token"
+  ],
+  "summary": "一页说清邀请奖励、邀请码和兑换步骤的分享页",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
